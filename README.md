@@ -1,7 +1,5 @@
 # BloodConnect-A-Full-Stack-MERN-Application-Dockerized-for-Seamless-Deployment.
 BloodConnect offering a digital bridge that automates donor-recipient matching, reducing the time spent on logistics and focusing on immediate medical response. Built using the MERN stack (MongoDB, Express, React, Node.js),to ensure seamless deployment and environment consistency, the entire application is containerized using Docker.
-Ek professional **README.md** file aapke GitHub project ka chehra hoti hai. Ye wahi 350-word description hai jo humne pehle discuss kiya tha, lekin ab isse proper GitHub formatting mein convert kar diya gaya hai.
-
 # BloodConnect: A Dockerized MERN Stack Platform
 
  Project Overview
