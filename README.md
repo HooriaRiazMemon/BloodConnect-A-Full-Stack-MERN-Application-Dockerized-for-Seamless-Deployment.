@@ -41,7 +41,3 @@ docker-compose up --build
 * **Frontend:** `http://localhost:3000`
 * **Backend API:** `http://localhost:5000`
 
-
-
-
-**Kya aap chahte hain ke main is README mein "Features List" ke icons (🩸, 🚀, 🛠️) aur mazeed enhance karun?**
